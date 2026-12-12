@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="University projects of Elshan Dehghanian at ADA University: logic gates, Hour of Code and LEGO Mindstorms EV3 robotics.">
+<title>Projects | Elshan Dehghanian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+ <div class="wrap bar">
+  <a class="logo" href="index.html">Elshan D.</a>
+  <nav aria-label="Main"><a href="index.html">Info</a><a href="projects.html" aria-current="page">Projects</a><a href="lab.html">Logic Lab</a></nav>
+ </div>
+</header>
+<main id="top">
+<section id="projects" class="wrap block page-top">
+ <h2>University Projects &ndash; ADA University</h2>
+ <p class="sub">Three team projects from SITE 1101: Principles of Information Systems.</p>
+ <div class="cards">
+  <article class="card">
+   <div class="thumb" style="--img:url('https://img.youtube.com/vi/XuYUF8oHcEI/hqdefault.jpg')"><span class="chip mono">Hardware</span></div>
+   <div class="body">
+    <h3>Logic Gates</h3>
+    <p>We built and tested NOT, AND and OR gates on a breadboard using NPN transistors, resistors, push buttons and LEDs, then explained why each circuit works.</p>
+    <p class="tech"><span>PN2222 transistors</span><span>Breadboard</span><span>Resistors</span><span>LEDs</span></p>
+    <button class="btn solid play" data-video="XuYUF8oHcEI" data-title="Logic Gates">Watch the video</button>
+   </div>
+  </article>
+  <article class="card">
+   <div class="thumb" style="--img:url('https://img.youtube.com/vi/KADMog4F-dY/hqdefault.jpg')"><span class="chip mono">Community</span></div>
+   <div class="body">
+    <h3>Hour of Code</h3>
+    <p>We planned and organised a community coding event that introduced programming to beginners in a simple, hands-on way.</p>
+    <p class="tech"><span>Event planning</span><span>Teaching</span><span>Teamwork</span></p>
+    <button class="btn solid play" data-video="KADMog4F-dY" data-title="Hour of Code">Watch the video</button>
+   </div>
+  </article>
+  <article class="card">
+   <div class="thumb" style="--img:url('https://img.youtube.com/vi/uZhH0pbJohM/hqdefault.jpg')"><span class="chip mono">Robotics</span></div>
+   <div class="body">
+    <h3>LEGO Mindstorms EV3</h3>
+    <p>We programmed an autonomous robot in JavaScript to detect and follow a predefined line, using motors and a gyro sensor for accurate turns.</p>
+    <p class="tech"><span>JavaScript</span><span>MakeCode</span><span>Gyro sensor</span><span>Motors</span></p>
+    <button class="btn solid play" data-video="uZhH0pbJohM" data-title="LEGO Mindstorms EV3">Watch the video</button>
+   </div>
+  </article>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>&copy; 2026 Elshan Dehghanian</span><span><a href="mailto:elshandehgan88@gmail.com">elshandehgan88@gmail.com</a></span></div></footer>
+<dialog id="vid" aria-label="Project video">
+ <div class="vhead"><strong id="vtitle"></strong><button id="vclose" class="btn" aria-label="Close video">Close</button></div>
+ <div class="vframe"><iframe id="vframe" title="Project video" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+ <a id="vlink" class="btn" target="_blank" rel="noopener">Open on YouTube</a>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
